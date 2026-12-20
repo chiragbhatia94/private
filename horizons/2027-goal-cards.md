@@ -5,7 +5,7 @@
 Only **4 priorities** are funded for daily/weekly willpower. Everything else is **Autopilot** or **Sequenced to H2**.
 
 ### Card 1: Career Leap & Staff Presence
-- **Goal:** Complete structured prep (DSA, System Design, Frontend/UI refresh, and the 2-phase Staff-Level Agentic AI Curriculum: Phase 1 breadth-first landscape/MCP/evals pass -> Phase 2 raw first-principles agent loops & production reliability: idempotency, retries, circuit breakers, observability/tracing, cost/latency), practice concise top-down Staff communication, and run a focused interview loop (including Staff/Principal systems roles and optional AI safety/governance roles at Google/DeepMind)—or execute a strong 90-day onboarding if an active offer converts.
+- **Goal:** Complete structured prep following the authoritative curricula in `private/curriculum/` (**Staff Engineer Interview Prep Syllabus** — DSA, System Design, LLD, Behavioral/CARL, Core Java & JVM Internals — and the **3-Phase Staff-Level AI Engineering Curriculum** from Notion), practice concise top-down Staff communication, and run a focused interview loop (including Staff/Principal systems roles and optional AI safety/governance roles at Google/DeepMind)—or execute a strong 90-day onboarding if an active offer converts.
 - **Difficulty:** Hard *(reframed from Impossible: you control prep depth, communication clarity, and loop quality—not hiring committees).*
 - **Why:** To step into a higher-leverage role where your technical depth is immediately recognized, not lost in translation.
 - **Feeling:** Sharp, respected, and in command of the room.
