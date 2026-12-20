@@ -5,7 +5,7 @@
 ## Current Horizon
 - **Active Window:** Horizon 0 — Phase B (**Dec 21 – Jan 2**: Off from office Dec 21–26, Digantara onsite, `urhives.com` play, AI Eng Phase 1, bike trip).
 - **Upcoming Schedule (Dec 21–26: ~8–9 hrs/day focused, 1–2 hrs/day bike prep, 5–6 hrs/day chill):**
-  - **Mon, Dec 21:** **1M RPS video** (`W4EwfEU8CGA`, ~2 hrs) + **AI Coding talks** (*Luke Alvoeiro — Multi-Agent Architecture That Ships*, 18m; *Matt Pocock — Workflow for AI Coding*, 1h36m) + **start `urhives.com` build/play** (~4–5 hrs applying those workflows) + casual bike orders.
+  - **Mon, Dec 21:** **1M RPS video** (`W4EwfEU8CGA`, ~2 hrs) + **AI Coding talks** ([*Luke Alvoeiro — Multi-Agent Architecture That Ships*](https://www.youtube.com/watch?v=ow1we5PzK-o), 18m; [*Matt Pocock — Workflow for AI Coding*](https://www.youtube.com/watch?v=-QFHIoCo-Ko), 1h36m) + **start `urhives.com` build/play** (~4–5 hrs applying those workflows) + casual bike orders.
   - **Tue, Dec 22:** **Morning (~4 hrs):** Review `private/notes/interview-prep/system-design/` + `garden/blogs/batch-workloads-observability/`. **Afternoon:** Travel + **Digantara F2F onsite (Hebbal)**. Evening off.
   - **Wed, Dec 23:** Continue **`urhives.com`** (~5–6 hrs, 90-min blocker cap) + **JVM Memory & GC** (~3 hrs) + bike orders.
   - **Thu, Dec 24:** **AI Engineering Phase 1 — Day 1** (`private/curriculum/ai-engineering.md`: Hello Interview In a Hurry & Core Concepts Part 1, Anthropic patterns/harnesses, MCP `2026-07-28`, A2A v1.0) + bike prep.
