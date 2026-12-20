@@ -2,7 +2,7 @@
 
 ## Horizon 3: Q1 2027 Keystone Habit Sequence (One Per Month, 30 Days Each)
 
-### Month 1 — January 2027 (Active Launch Habit: Physical + Mental Anchor)
+### Month 1 — January 2027 (Active Launch Habit: Physical + Mental Anchor — starts Jan 3 post-bike trip)
 - **Habit:** Morning movement (swim or Couch-to-5K) + 10 min stillness before checking Slack/email.
 - **Make It Enjoyable:** Favorite podcast or playlist on walks/runs; swimming gear packed the night before.
 - **Earn It:** Morning coffee or guilt-free evening unwind unlocks only after the morning anchor is done.

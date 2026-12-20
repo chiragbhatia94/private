@@ -5,7 +5,7 @@
 Only **4 priorities** are funded for daily/weekly willpower. Everything else is **Autopilot** or **Sequenced to H2**.
 
 ### Card 1: Career Leap & Staff Presence
-- **Goal:** Complete structured prep (DSA, System Design, Frontend/UI refresh, AI Engineering), practice concise top-down Staff communication, and run a focused interview loop—or execute a strong 90-day onboarding if a December offer converts.
+- **Goal:** Complete structured prep (DSA, System Design, Frontend/UI refresh, and the 2-phase Staff-Level Agentic AI Curriculum: Phase 1 breadth-first landscape/MCP/evals pass -> Phase 2 raw first-principles agent loops & production reliability: idempotency, retries, circuit breakers, observability/tracing, cost/latency), practice concise top-down Staff communication, and run a focused interview loop (including Staff/Principal systems roles and optional AI safety/governance roles at Google/DeepMind)—or execute a strong 90-day onboarding if an active offer converts.
 - **Difficulty:** Hard *(reframed from Impossible: you control prep depth, communication clarity, and loop quality—not hiring committees).*
 - **Why:** To step into a higher-leverage role where your technical depth is immediately recognized, not lost in translation.
 - **Feeling:** Sharp, respected, and in command of the room.
@@ -33,13 +33,13 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 ## 2. Autopilot & Sequenced Buckets
 
 - **Autopilot & Life Admin (Set once, zero daily willpower):**
+  - Maintain a disciplined **6-month financial runway** to preserve optionality and reduce decision stress.
   - Automate Bengaluru home savings and retirement SIPs in January.
   - Time-box car and bike upgrade research/purchase to Q2.
   - Pre-book 2–3 domestic trips and 1 foreign trip as mandatory recovery.
 - **Sequenced to H2 (Guilt-free weekend play only in H1):**
-  - Public publishing on **TheStaffBlueprint.com** (Q3).
+  - Resume publishing on **TheStaffBlueprint.com** (blog, YouTube, and Instagram already launched in 2026) and add the `digital-garden` section alongside `blogs` (Q3).
   - Production deployment of micro-apps on **Urhives.com** (Q4).
-  - Deciding whether the **Digital Garden** goes public (Q3).
 
 ---
 
@@ -48,7 +48,7 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 | Phase | Dates | Focus | Hard Boundary |
 | :--- | :--- | :--- | :--- |
 | **Phase A: Close the 3 Loops** | Dec 6 – Dec 15 | Prep for **Apple (Dec 11)** + follow-ups for **eBay** and **Digantara**; timed 45-min JS/React UI drills, DSA, concise Staff communication; no new interview loops. | Do not touch `urhives.com` infra (auth, DNS, subdomains) before Dec 11. |
-| **Phase B: Cool-Off & Sandbox** | Dec 16 – Dec 31 | ~60% true rest (sleep, morning swims, zero-agenda days); 2–3 days time-boxed `urhives.com` play (1 small UI/micro-app for joy and frontend muscle memory); 1–2 half-days late Dec to handwrite 4 Goal Cards, automate SIPs, and lock in Jan habits. | Leave `urhives.com` unpublished if unfinished on Dec 31—commit cleanly and park it. |
+| **Phase B: Cool-Off, Onsites & Bike Trip** | Dec 16 – Jan 2 | Complete **Digantara F2F (Dec 22)**; cool-off & 2–3 days time-boxed `urhives.com` / Agentic AI Phase 1 play (**Dec 23–26**); **Bike Trip (Dec 27 – Jan 2)** for full recovery; handwrite 4 Goal Cards & automate SIPs. | Leave `urhives.com` unpublished if unfinished; no grind during bike trip; shift cleanly into Apple Jan 12 onsite prep on Jan 3. |
 
 ---
 
@@ -58,5 +58,5 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 | :--- | :--- | :--- | :--- |
 | **Q1 (Jan–Mar)** | Foundation & Prep | **Career:** Core DSA, System Design, AI Eng prep *(or 90-day onboarding if Dec offer converts)*; private Digital Garden notes. **Physical:** Nutrition baseline + swimming + Couch-to-5K Weeks 1–6. **Mental:** Daily 10-min meditation or therapy cadence. **Relationship:** Honest reflection & criteria clarity. | Automate home/retirement SIPs (Jan); Domestic Trip #1 (Mar). |
 | **Q2 (Apr–Jun)** | Execution & Clarity | **Career:** Active Staff interview loop + top-down communication drills *(or mid-year Staff impact review)*. **Physical:** Complete Couch-to-5K Week 9 (first continuous 5K); ~5–6 kg down. **Relationship:** Reach clear marriage decision & act on it. | Finalize car & bike upgrade; Domestic Trip #2 (Jun). |
-| **Q3 (Jul–Sep)** | Transition & First Ship | **Career:** Onboard new role with firm boundaries *(or consolidate current role)*. **Physical:** Maintain 5K fitness & ~8–10 kg down. **Unlock H2:** Publish 1–2 deep-dive posts on `TheStaffBlueprint.com` from Q1–Q2 notes; decide if Digital Garden goes public. | Book & take Foreign Trip (Q3/Q4). |
+| **Q3 (Jul–Sep)** | Transition & First Ship | **Career:** Onboard new role with firm boundaries *(or consolidate current role)*. **Physical:** Maintain 5K fitness & ~8–10 kg down. **Unlock H2:** Resume publishing 1–2 deep-dive posts on `TheStaffBlueprint.com` (`blogs`) from Q1–Q2 notes and launch the `digital-garden` section on `TheStaffBlueprint.com`. | Book & take Foreign Trip (Q3/Q4). |
 | **Q4 (Oct–Dec)** | Build & Consolidate | **Unlock H2:** Polish and deploy 1 focused AI/full-stack micro-app on `Urhives.com` (not the whole ecosystem). **Health & Mental:** Sustain -10 kg, 5K, and composure habits through year-end. | Domestic Trip #3; Annual finance & 2028 Board review. |
