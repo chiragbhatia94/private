@@ -48,7 +48,7 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 | Phase | Dates | Focus | Hard Boundary |
 | :--- | :--- | :--- | :--- |
 | **Phase A: Close the 3 Loops** | Dec 6 – Dec 15 | Prep for **Apple (Dec 11)** + follow-ups for **eBay** and **Digantara**; timed 45-min JS/React UI drills, DSA, concise Staff communication; no new interview loops. | Do not touch `urhives.com` infra (auth, DNS, subdomains) before Dec 11. |
-| **Phase B: Cool-Off, Onsites & Bike Trip** | Dec 16 – Jan 2 | Complete **Digantara F2F (Dec 22)**; cool-off & 2–3 days time-boxed `urhives.com` / Agentic AI Phase 1 play (**Dec 23–26**); **Bike Trip (Dec 27 – Jan 2)** for full recovery; handwrite 4 Goal Cards & automate SIPs. | Leave `urhives.com` unpublished if unfinished; no grind during bike trip; shift cleanly into Apple Jan 12 onsite prep on Jan 3. |
+| **Phase B: Leave, Onsites & Bike Trip** | Dec 21 – Jan 2 | Off office Dec 21–26: **1M RPS video** + `urhives.com` play (Dec 21, 23); **Digantara F2F (Dec 22 afternoon)**; **JVM Memory & GC** (Dec 23, 26); **AI Eng Phase 1** via Hello Interview + MCP/A2A/Security (Dec 24–25); **Bike Trip (Dec 27 – Jan 2)**. | Keep `urhives.com` fun (90-min blocker cap; leave unpublished if unfinished); zero laptop on bike trip; shift cleanly into Apple Jan 12 sprint on Jan 3; defer AI Eng Phase 2 (raw local loop) until post-Apple. |
 
 ---
 

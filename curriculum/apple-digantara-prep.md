@@ -19,7 +19,7 @@ Your `batch-workloads-observability` experience (Airflow + Spark + Prometheus/St
 ## 2. Apple — Tue, Jan 12, 2027 (4 Face-to-Face Rounds)
 **Role:** Senior Software Engineer (Java, Spring Boot & Microservices), Customer Systems — IS&T (AppleCare online support: 6B visits/yr, Genius Bar, contact center).
 
-> **Critical Correction:** This Apple role is **100% Java / Spring Boot / JVM / Distributed Backend** — zero React/frontend. Drop frontend drills until after Jan 12.
+> **Note on Existing Notes:** You already have strong Notion notes in `private/notes/interview-prep/` for **System Design**, **DSA**, **LLD**, and **Behavioral** — **revise** those instead of re-studying from scratch. Spend fresh study time on **Java / JVM Internals / Spring / GoF**, which do not have notes yet.
 
 ### High-Priority Study Checklist (Mapped Directly to JD)
 
@@ -31,7 +31,7 @@ Your `batch-workloads-observability` experience (Airflow + Spark + Prometheus/St
 - [ ] **Production Diagnostics:** Thread dumps (deadlocks, thread starvation), heap dumps (OOM / memory leaks), JFR (Java Flight Recorder).
 
 #### B. Design Principles, GoF Patterns & LLD *(Explicit JD Priority)*
-- [ ] **OOP & SOLID:** Composition over inheritance, dependency inversion, testable/extensible backend design (JUnit/Mockito testability).
+- [ ] **OOP & SOLID:** Composition over inheritance, dependency inversion, testable/extensible backend design (JUnit/Mockito testability). *(Revise `../notes/interview-prep/lld.md`.)*
 - [ ] **GoF Patterns in Production Java:** Strategy, Factory/Abstract Factory, Builder, Decorator, Proxy, Chain of Responsibility, Observer, State, Template Method, Singleton (double-checked locking + `volatile`, enum singleton).
 - [ ] **LLD Practice (2–3 timed problems in clean Java):** e.g., Rate Limiter, Notification/Ticket Routing System (Customer Systems domain), In-Memory Cache with TTL/LRU, Circuit Breaker.
 
@@ -42,14 +42,14 @@ Your `batch-workloads-observability` experience (Airflow + Spark + Prometheus/St
 
 #### D. High-Scale Distributed Systems, Databases & Networking *(AppleCare 6B Visits/Yr)*
 - [ ] **1M RPS Local/Edge Architecture Deep-Dive:** Watch `https://www.youtube.com/watch?v=W4EwfEU8CGA` and distill key concurrency/OS/networking takeaways into `garden/drafts/`.
-- [ ] **Networking & Edge (Explicit Preferred JD):** OSI model, TCP 3-way handshake & slow start, TLS/HTTPS handshake, HTTP/1.1 vs HTTP/2 (multiplexing, HOL blocking) vs HTTP/3 (QUIC), DNS, CDN caching & invalidation, L4 vs L7 load balancing.
-- [ ] **Relational (Postgres/MySQL) & NoSQL (Cassandra/MongoDB):** Indexing (B-Tree, composite index order, covering indexes), query execution plans (`EXPLAIN ANALYZE`), MVCC & isolation anomalies, Cassandra partitioning/clustering keys/compaction/consistency levels, schema design tradeoffs.
+- [ ] **Networking & Edge (Explicit Preferred JD):** OSI model, TCP 3-way handshake & slow start, TLS/HTTPS handshake, HTTP/1.1 vs HTTP/2 (multiplexing, HOL blocking) vs HTTP/3 (QUIC), DNS, CDN caching & invalidation, L4 vs L7 load balancing. *(Revise `../notes/interview-prep/system-design/core-concepts/networking-essentials.md`, `key-technologies/cdn.md`, `key-technologies/load-balancer.md`.)*
+- [ ] **Relational (Postgres/MySQL) & NoSQL (Cassandra/MongoDB):** Indexing (B-Tree, composite index order, covering indexes), query execution plans (`EXPLAIN ANALYZE`), MVCC & isolation anomalies, Cassandra partitioning/clustering keys/compaction/consistency levels, schema design tradeoffs. *(Revise `../notes/interview-prep/system-design/core-concepts/data-modeling-indexing.md`, `sharding.md`, `cap-theorem.md`, `key-technologies/core-database.md`.)*
 - [ ] **Distributed Reliability:** Idempotency keys, retries with exponential backoff + jitter, circuit breakers, bulkheads, distributed locking, saga/outbox pattern, K8s deployment & zero-downtime rollouts.
 - [ ] **Bonus Differentiator:** Leverage your **Airflow / Spark / Observability** depth (explicitly listed under Apple Preferred Qualifications).
 
 #### E. DSA & Tech Lead Communication
-- [ ] **DSA (Java):** 1–2 timed medium/hard problems/day during Jan 3–11 (trees/graphs, sliding window, heap, DP, concurrency coding) — clean, bug-free Java.
-- [ ] **Staff/TL Behavioral & Design Reviews:** Prep 3 crisp **Headline + 3-bullet** stories (architecture tradeoff under pressure, cross-team influence/mentoring, high-scale outage/performance fix).
+- [ ] **DSA (Java):** 1–2 timed medium/hard problems/day during Jan 3–11 (trees/graphs, sliding window, heap, DP, concurrency coding) — clean, bug-free Java. *(Revise `../notes/interview-prep/dsa/dsa.md` & `constraints-to-complexity.md`.)*
+- [ ] **Staff/TL Behavioral & Design Reviews:** Prep 3 crisp **Headline + 3-bullet** stories (architecture tradeoff under pressure, cross-team influence/mentoring, high-scale outage/performance fix). *(Revise `../notes/interview-prep/behavioral.md` & `system-design/delivery-framework.md`.)*
 
 ---
 
@@ -57,9 +57,12 @@ Your `batch-workloads-observability` experience (Airflow + Spark + Prometheus/St
 
 | Dates | Focus | Guardrail |
 | :--- | :--- | :--- |
-| **Dec 20 – Dec 21** | Light Digantara review (Spark tuning, pipeline reliability, war stories) | Cap at 90 min/day; sleep well before Tue Dec 22. |
-| **Tue, Dec 22** | **Digantara Onsite (Hebbal)** | Log 3 lessons afterward; unwind in the evening. |
-| **Dec 23 – Dec 26** | Cool-off + light Apple foundation: watch 1M RPS video (`W4EwfEU8CGA`) + brush up JVM memory/GC + 2027 Goal Cards/SIPs | Keep leave light; 1 Protected Zero Day. |
+| **Mon, Dec 21** | **1M RPS video** (`W4EwfEU8CGA`, ~2 hrs) + **AI Coding talks** (Luke Alvoeiro 18m + Matt Pocock 1h36m) + **start `urhives.com`** (~4–5 hrs) + bike orders | 90-min blocker cap on `urhives`; 5–6 hrs chill. |
+| **Tue, Dec 22** | **Morning (~4 hrs):** Review `system-design/` notes + `batch-workloads-observability/posts/`. **Afternoon:** **Digantara F2F (Hebbal)** | Evening off / chill. |
+| **Wed, Dec 23** | Continue **`urhives.com`** (~5–6 hrs) + **JVM Memory & GC** (~3 hrs) + bike orders | 90-min blocker cap on `urhives`; 5–6 hrs chill. |
+| **Thu, Dec 24** | **AI Eng Phase 1 — Day 1** (Hello Interview + Anthropic + MCP + A2A) + bike prep | No code; 5–6 hrs chill. |
+| **Fri, Dec 25** | **AI Eng Phase 1 — Day 2** (Hello Interview RAG/Evals/Breakdowns + Eugene Yan + OWASP/HITL) + bike prep | No code; 5–6 hrs chill. |
+| **Sat, Dec 26** | **JVM Concurrency/GC wrap-up** (~3–4 hrs) or finish/park `urhives.com` + 4 Goal Cards note | Bike packing + early sleep. |
 | **Dec 27 – Jan 2** | **Bike Trip** | **Zero study, zero laptop.** Full recharge. |
 | **Jan 3 – Jan 4** | **Apple Sprint — JVM & Concurrency:** GC (G1/ZGC), JMM, JIT, `ConcurrentHashMap`, `ThreadPoolExecutor`, Virtual Threads, JFR/dumps | Start Jan 30-day morning anchor habit. |
 | **Jan 5 – Jan 6** | **Apple Sprint — Design Patterns, LLD & Spring:** SOLID, GoF patterns, 2 timed Java LLD problems, Spring/WebFlux/@Transactional | 1–2 timed DSA problems/day in Java. |

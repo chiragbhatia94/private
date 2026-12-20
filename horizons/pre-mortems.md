@@ -1,14 +1,14 @@
 # Pre-Mortems & If-Then Failure Rules
 
-## Horizon 0: December 2026 (Failure on Dec 31)
-1. **Infra Procrastination Before Dec 11:**
-   - **If** I open the `urhives` repo before Dec 11, **then** I close it immediately and do one timed 45-min React/JS or DSA problem instead.
-2. **Interview Outcome Whiplash:**
-   - **If** Apple, eBay, or Digantara does not pan out, **then** I log 3 concrete lessons in `private/logs/2026-12.md`, treat it as calibration, and take the next day completely off-screen.
-3. **Slow Follow-Ups Hijacking Leave:**
-   - **If** a follow-up round lands during leave, **then** I cap prep to 90 minutes the evening before and protect the rest of my leave.
-4. **Perfectionism in Phase B:**
-   - **If** a `urhives.com` blocker takes more than 90 minutes during leave, **then** I log it in `TODO.md`, leave the site unpublished, and close the laptop.
+## Horizon 0: Dec 2026 – Jan 12, 2027 (Active Onsites & Leave)
+1. **Shiny-Object Drift During Apple Sprint (Jan 3–11):**
+   - **If** I open `urhives.com` or start AI Engineering Phase 2 (raw loop coding) between Jan 3 and Jan 12, **then** I close it immediately and switch back to JVM/Java/Spring/System Design prep.
+2. **Post-Trip Inertia on Jan 3:**
+   - **If** returning from the bike trip kills momentum on Jan 3, **then** I run a 30-min minimum JVM review + morning swim to lock the streak immediately.
+3. **Interview Outcome Whiplash:**
+   - **If** Digantara, eBay, or Apple does not pan out, **then** I log 3 concrete lessons in `private/logs/2026-12.md` (or `2027-01.md`), treat it as calibration, and take the next day completely off-screen.
+4. **Perfectionism in Leave Sandbox (Dec 21–26):**
+   - **If** a `urhives.com` blocker takes more than 90 minutes or stops feeling fun during leave, **then** I log it in `TODO.md`, leave the site unpublished, and switch to reading/chilling.
 
 ---
 

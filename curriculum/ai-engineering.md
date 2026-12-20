@@ -8,57 +8,52 @@ This document outlines a three-phase study plan for Staff/Principal-level AI eng
 
 ## Phase 1: The 24-Hour Breadth Pass (1 Weekend)
 
-**Goal:** Master the vocabulary, architectural boundaries, and system tradeoffs.
+**Goal:** Master the vocabulary, architectural boundaries, and system tradeoffs using **Hello Interview's Agentic System Design** as the primary spine, supplemented by protocol specs, enterprise RAG governance, security, and state-persistence details that Hello Interview does not cover in full.
 
 **Constraint:** Do not write a single line of code during this phase.
 
-### Day 1: Foundations Refresher, Agentic Orchestration & Protocols (12 Hours)
+### Day 1: Foundations, Delivery Framework, Core Concepts & Protocols (~8–12 Hours)
 
-**Focus:** Quick LLM mechanics refresher, then how agents reason, manage context, route, and communicate across boundaries.
+**Focus:** Establish one unified interview delivery framework (matching Hello Interview's System Design structure), then cover agentic orchestration, context engineering, harnesses, and interoperability protocols.
 
-- **Hours 0–0.5 (Quick Skim):** *LLM & ML Fundamentals Refresher*
-    - **Resources:** Hugging Face LLM Course Ch. 1 (tokenization/attention) & Google ML Crash Course (selected modules).
-    - **Objective:** Fast conceptual refresher on attention, tokenization, context limits, training vs. inference, fine-tuning vs. RAG, and ML splits/loss/overfitting.
-- **Hours 0.5–3:** *Anthropic: Building Effective AI Agents*, *Effective Context Engineering*, & *Effective Harnesses for Long-Running Agents*
-    - **Links:**
-        - [https://www.anthropic.com/research/building-effective-agents](https://www.anthropic.com/research/building-effective-agents)
-        - [https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
-        - [https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
-    - **Objective:** Master the 5 core workflow patterns (Prompt Chaining, Routing, Parallelization via Sectioning/Voting, Orchestrator-Workers, Evaluator-Optimizer), long-horizon context management (compaction, structured note-taking, just-in-time retrieval), and harness design.
-- **Hours 3–8:** [*DeepLearning.AI](http://deeplearning.ai/): Agentic AI (Andrew Ng)*
-    - **Link:** [https://www.deeplearning.ai/courses/agentic-ai](https://www.deeplearning.ai/courses/agentic-ai)
-    - **Objective:** Watch at 1.5x speed, skipping coding labs. Focus on the ReAct loop, tool execution, reflection, multi-agent coordination, and component-level evaluations.
-- **Hours 8–9:** *Agentic AI System Design Crash Course — Piyush Garg (Oct 2026)*
-    - **Link:** [https://www.youtube.com/watch?v=TDReumVAUmI](https://www.youtube.com/watch?v=TDReumVAUmI)
-    - **Objective:** Translate single-agent concepts into a backend/distributed-systems mental model before diving into interoperability protocols.
-- **Hours 9–10:** *Model Context Protocol (MCP) Architecture Spec (`2026-07-28`)*
-    - **Link:** [https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
-    - **Objective:** Understand the vertical client-host-server boundary, stateless **Streamable HTTP** (replacing deprecated `HTTP+SSE`), per-request `_meta` capability negotiation, `server/discover`, `InputRequiredResult` elicitation, and strict server isolation.
-- **Hours 10–12:** [*DeepLearning.AI](http://deeplearning.ai/): A2A: The Agent2Agent Protocol* & *A2A v1.0 Spec Overview*
-    - **Links:**
-        - [https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol](https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol)
-        - [https://a2a-protocol.org/latest/specification/](https://a2a-protocol.org/latest/specification/)
-    - **Objective:** Understand horizontal agent collaboration, `agent-card.json` discovery, state opacity, and multi-binding support (JSON-RPC, gRPC, and HTTP+JSON/REST).
+- **Module 1: Hello Interview — In a Hurry & Core Concepts (Part 1)**
+  - **Link:** [https://www.hellointerview.com/learn/agentic-system-design/in-a-hurry/introduction](https://www.hellointerview.com/learn/agentic-system-design/in-a-hurry/introduction)
+  - **Sections:** *Introduction*, *Delivery Framework* (Requirements → Core Entities → API/System Interface → HLD → Deep Dives → **Evals**), *LLM Fundamentals*, *Context Engineering*, and *Agents & Harnesses*.
+- **Module 2: Workflow Patterns & Long-Horizon Harnesses (Anthropic + DeepLearning.AI)**
+  - **Links:**
+    - [https://www.anthropic.com/research/building-effective-agents](https://www.anthropic.com/research/building-effective-agents)
+    - [https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+    - [https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+    - *(Optional 1.5x depth)* [https://www.deeplearning.ai/courses/agentic-ai](https://www.deeplearning.ai/courses/agentic-ai) (ReAct loop, reflection, component-level evals)
+    - *(AI Coding & Harness Practice)* **Luke Alvoeiro (Factory):** *The Multi-Agent Architecture That Actually Ships* (18m, AI Engineer) & **Matt Pocock:** *Full Walkthrough: Workflow for AI Coding* (1h36m, AI Engineer)
+  - **Objective (Not in Hello Interview):** Master the 5 core workflow patterns (Prompt Chaining, Routing, Parallelization via Sectioning/Voting, Orchestrator-Workers, Evaluator-Optimizer) and long-horizon context tactics (compaction, structured note-taking, just-in-time retrieval).
+- **Module 3: Model Context Protocol (MCP) Architecture Spec (`2026-07-28`)**
+  - **Link:** [https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
+  - **Objective (Not in Hello Interview):** Vertical client-host-server boundary, stateless **Streamable HTTP** (replacing deprecated `HTTP+SSE`), per-request `_meta` capability negotiation, `server/discover`, `InputRequiredResult` elicitation, and strict server isolation.
+- **Module 4: A2A — The Agent2Agent Protocol (v1.0 Spec)**
+  - **Links:**
+    - [https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol](https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol)
+    - [https://a2a-protocol.org/latest/specification/](https://a2a-protocol.org/latest/specification/)
+  - **Objective (Not in Hello Interview):** Horizontal agent collaboration, `agent-card.json` discovery, state opacity, and multi-binding support (JSON-RPC, gRPC, HTTP+JSON/REST).
 
-### Day 2: Data, RAG Governance, Security, Evals & System Design (12 Hours)
+### Day 2: RAG Governance, Evals, Security, State Persistence & Problem Breakdowns (~8–12 Hours)
 
-**Focus:** How to scale, govern, secure, evaluate, and persist these systems in production.
+**Focus:** How to scale, govern, secure, evaluate, and persist agentic systems in production, applied through concrete problem breakdowns.
 
-- **Hours 1–4.5:** *Eugene Yan's Blog: Patterns for Building LLM-based Systems & Products*
-    - **Link:** [https://eugeneyan.com/writing/llm-patterns/](https://eugeneyan.com/writing/llm-patterns/)
-    - **Objective:** Deep dive into RAG (chunking, dense vs. sparse retrieval, Reciprocal Rank Fusion, reranking), Agentic Search vs. Vector RAG tradeoffs, semantic caching, and **enterprise RAG governance** (permission-aware metadata filtering, document-version conflicts, claim-linked evidence ledgers, and explicit abstention on unanswerable queries).
-- **Hours 4.5–7.5:** *Evals, Economics & Security (Eugene Yan / [DeepLearning.AI](http://deeplearning.ai/) / OWASP)*
-    - **Link:** [https://genai.owasp.org/llm-top-10/](https://genai.owasp.org/llm-top-10/)
-    - **Objective:**
-        - **Eval Rigor:** LLM-as-a-Judge, **repeated-run variability** (running tasks 3x for pass-rate stability), **grader calibration** (auditing judge drift), **frozen held-out datasets**, and **cost per successful task**.
-        - **Economics & Security:** Prompt prefix caching, OWASP LLM Top 10, indirect prompt injection, execution sandboxing (containers/microVMs), cross-user data isolation, tamper-resistant approvals, and scoped OAuth/RBAC across agent boundaries.
-- **Hours 7.5–9:** *AI System Design Tutorial — Codebasics (Oct 2026)* + *HITL & State Persistence Whiteboard*
-    - **Link:** [https://www.youtube.com/watch?v=S6jy0T85DFs](https://www.youtube.com/watch?v=S6jy0T85DFs)
-    - **Objective:** Watch the end-to-end walkthrough (API gateways, auth, guardrails, semantic cache, CDC freshness, HITL, model routers, fallback providers, observability). Sketch a PostgreSQL schema (`threads` + `messages` in `JSONB`, state enums: `RECEIVED`, `CLASSIFIED`, `EVIDENCE_READY`, `AWAITING_APPROVAL`, `EXECUTING`, `COMPLETED`, `FAILED`), idempotency keys, token/step circuit breakers, and OpenTelemetry span tracing.
-- **Hours 9–12:** *Synthesis & Whiteboarding (Pick 2 of 3 Prompts, No Notes)*
-    - **Prompt A (Autonomous SDLC Agent):** Multi-tenant PR authoring & security remediation combining an A2A Orchestrator, MCP-backed repo/RAG server, sandboxed runner, HITL gate, and eval pipeline.
-    - **Prompt B (Enterprise Policy RAG):** Multi-team internal policy assistant covering ingestion, versioning, permission-aware filters, conflicting policies, citations, and an unavailable vector store.
-    - **Prompt C (Support Triage with Human-Approved Refunds):** State transitions, tool contracts, tamper-resistant approvals, idempotency, recovery, tracing, cost, and handling a **timeout after an external write succeeds**.
+- **Module 5: Hello Interview — Core Concepts (Part 2): RAG & Evals**
+  - **Sections:** *RAG* and *Evals* on Hello Interview.
+- **Module 6: Enterprise RAG Governance & Retrieval Tradeoffs (Eugene Yan)**
+  - **Link:** [https://eugeneyan.com/writing/llm-patterns/](https://eugeneyan.com/writing/llm-patterns/)
+  - **Objective (Deeper than Hello Interview):** Chunking, dense vs. sparse retrieval, Reciprocal Rank Fusion (RRF), reranking, Agentic Search vs. Vector RAG tradeoffs, semantic caching, and **enterprise RAG governance** (permission-aware metadata filtering, document-version conflicts, claim-linked evidence ledgers, and explicit abstention on unanswerable queries).
+- **Module 7: Eval Rigor, Economics, Security & State Persistence (OWASP + Production Controls)**
+  - **Link:** [https://genai.owasp.org/llm-top-10/](https://genai.owasp.org/llm-top-10/)
+  - **Objective (Gaps to Cover Explicitly):**
+    - **Eval Rigor:** LLM-as-a-Judge, **repeated-run variability** (running tasks 3x for pass-rate stability), **grader calibration** (auditing judge drift), **frozen held-out datasets**, and **cost per successful task**.
+    - **Economics & Security:** Prompt prefix caching, OWASP LLM Top 10, indirect prompt injection, execution sandboxing (containers/microVMs), cross-user data isolation, tamper-resistant approvals, and scoped OAuth/RBAC across agent boundaries.
+    - **HITL & State Persistence Whiteboard:** PostgreSQL schema (`threads` + `messages` in `JSONB`, state enums: `RECEIVED`, `CLASSIFIED`, `EVIDENCE_READY`, `AWAITING_APPROVAL`, `EXECUTING`, `COMPLETED`, `FAILED`), idempotency keys, token/step circuit breakers, OpenTelemetry span tracing, and handling a **timeout after an external write succeeds**.
+- **Module 8: Hello Interview — Problem Breakdowns (Walkthroughs + Tradeoff Defense)**
+  - **Problems:** *AI Code Review Bot* (maps to Autonomous SDLC Agent), *Support Agent* (maps to Support Triage with HITL Refunds), *Personal Assistant*, and *Incident Investigation*.
+  - **Drill:** Walk through 2–3 breakdowns using Hello Interview's Delivery Framework, explicitly injecting MCP/A2A boundaries, ACL-filtered RAG, and timeout-after-write idempotency into the Deep Dives.
 
 ---
 
