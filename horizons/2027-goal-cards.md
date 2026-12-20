@@ -1,0 +1,62 @@
+# 2026–2027 Master Plan & Goal Cards
+
+## 1. Annual Goal Cards (2027 Board Priorities — Max 4 Funded)
+
+Only **4 priorities** are funded for daily/weekly willpower. Everything else is **Autopilot** or **Sequenced to H2**.
+
+### Card 1: Career Leap & Staff Presence
+- **Goal:** Complete structured prep (DSA, System Design, Frontend/UI refresh, AI Engineering), practice concise top-down Staff communication, and run a focused interview loop—or execute a strong 90-day onboarding if a December offer converts.
+- **Difficulty:** Hard *(reframed from Impossible: you control prep depth, communication clarity, and loop quality—not hiring committees).*
+- **Why:** To step into a higher-leverage role where your technical depth is immediately recognized, not lost in translation.
+- **Feeling:** Sharp, respected, and in command of the room.
+
+### Card 2: Physical Rebuild
+- **Goal:** Lose 10 kg sustainably (~0.8–1 kg/month) and progress from walking 10 km to running a continuous 5K (9-week Couch-to-5K progression, 3 runs/week with swimming, 11 office floors, and rest in between).
+- **Difficulty:** Hard *(requires structured nutrition and aerobic pacing rather than bursts of motivation).*
+- **Why:** To reclaim physical energy and stamina so work pressure does not derail your health again.
+- **Feeling:** Light, strong, and proud of your discipline.
+
+### Card 3: Emotional Composure & Burnout-Proofing
+- **Goal:** Establish a daily emotional regulation practice (meditation, journaling, or therapy), hold firm work/rest boundaries, and take **1 full Protected Zero Day every week** dedicated purely to friends, dates, or unstructured recharge—with zero office work and zero goal-tracking (**6+1 week**).
+- **Difficulty:** Hard *(requires rewiring default stress and anger responses, not just "trying to stay calm").*
+- **Why:** To protect your peace, prevent burnout, and show up as the grounded, mature version of yourself at work and home.
+- **Feeling:** Calm, unshakeable, and present.
+
+### Card 4: Relationship Clarity
+- **Goal:** Make a clear, conscious decision on marriage by Q2—and either actively invest in finding a partner or commit peaceably to staying single for now.
+- **Difficulty:** Hard *(reframed from Impossible: you cannot force meeting the right person, but you can close the mental loop and act deliberately).*
+- **Why:** To eliminate drift and build a personal life by choice.
+- **Feeling:** Clear, grounded, and at peace with your path.
+
+---
+
+## 2. Autopilot & Sequenced Buckets
+
+- **Autopilot & Life Admin (Set once, zero daily willpower):**
+  - Automate Bengaluru home savings and retirement SIPs in January.
+  - Time-box car and bike upgrade research/purchase to Q2.
+  - Pre-book 2–3 domestic trips and 1 foreign trip as mandatory recovery.
+- **Sequenced to H2 (Guilt-free weekend play only in H1):**
+  - Public publishing on **TheStaffBlueprint.com** (Q3).
+  - Production deployment of micro-apps on **Urhives.com** (Q4).
+  - Deciding whether the **Digital Garden** goes public (Q3).
+
+---
+
+## 3. Horizon 0: December 2026 Reset & Active Loops (Dec 6 – Dec 31)
+
+| Phase | Dates | Focus | Hard Boundary |
+| :--- | :--- | :--- | :--- |
+| **Phase A: Close the 3 Loops** | Dec 6 – Dec 15 | Prep for **Apple (Dec 11)** + follow-ups for **eBay** and **Digantara**; timed 45-min JS/React UI drills, DSA, concise Staff communication; no new interview loops. | Do not touch `urhives.com` infra (auth, DNS, subdomains) before Dec 11. |
+| **Phase B: Cool-Off & Sandbox** | Dec 16 – Dec 31 | ~60% true rest (sleep, morning swims, zero-agenda days); 2–3 days time-boxed `urhives.com` play (1 small UI/micro-app for joy and frontend muscle memory); 1–2 half-days late Dec to handwrite 4 Goal Cards, automate SIPs, and lock in Jan habits. | Leave `urhives.com` unpublished if unfinished on Dec 31—commit cleanly and park it. |
+
+---
+
+## 4. 2027 Quarterly Roadmap
+
+| Quarter | Primary Focus | Key Milestones | Autopilot / Life Admin |
+| :--- | :--- | :--- | :--- |
+| **Q1 (Jan–Mar)** | Foundation & Prep | **Career:** Core DSA, System Design, AI Eng prep *(or 90-day onboarding if Dec offer converts)*; private Digital Garden notes. **Physical:** Nutrition baseline + swimming + Couch-to-5K Weeks 1–6. **Mental:** Daily 10-min meditation or therapy cadence. **Relationship:** Honest reflection & criteria clarity. | Automate home/retirement SIPs (Jan); Domestic Trip #1 (Mar). |
+| **Q2 (Apr–Jun)** | Execution & Clarity | **Career:** Active Staff interview loop + top-down communication drills *(or mid-year Staff impact review)*. **Physical:** Complete Couch-to-5K Week 9 (first continuous 5K); ~5–6 kg down. **Relationship:** Reach clear marriage decision & act on it. | Finalize car & bike upgrade; Domestic Trip #2 (Jun). |
+| **Q3 (Jul–Sep)** | Transition & First Ship | **Career:** Onboard new role with firm boundaries *(or consolidate current role)*. **Physical:** Maintain 5K fitness & ~8–10 kg down. **Unlock H2:** Publish 1–2 deep-dive posts on `TheStaffBlueprint.com` from Q1–Q2 notes; decide if Digital Garden goes public. | Book & take Foreign Trip (Q3/Q4). |
+| **Q4 (Oct–Dec)** | Build & Consolidate | **Unlock H2:** Polish and deploy 1 focused AI/full-stack micro-app on `Urhives.com` (not the whole ecosystem). **Health & Mental:** Sustain -10 kg, 5K, and composure habits through year-end. | Domestic Trip #3; Annual finance & 2028 Board review. |
