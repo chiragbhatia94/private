@@ -35,7 +35,9 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 - **Autopilot & Life Admin (Set once, zero daily willpower):**
   - Maintain a disciplined **6-month financial runway** to preserve optionality and reduce decision stress.
   - Automate Bengaluru home savings and retirement SIPs in January.
-  - Time-box car and bike upgrade research/purchase to Q2.
+  - Time-box car and bike purchase research/buying to Q2 (~₹13.6–15.6L combined; fund without breaking the 6-month runway or home/retirement SIPs):
+    - **Bike:** Triumph Bonneville T40 Black Edition (~₹3.6L on-road budget; ~₹2.8L ex-showroom).
+    - **Car:** ₹10–12L budget.
   - Pre-book 2–3 domestic trips and 1 foreign trip as mandatory recovery.
 - **Sequenced to H2 (Guilt-free weekend play only in H1):**
   - Resume publishing on **TheStaffBlueprint.com** (blog, YouTube, and Instagram already launched in 2026) and add the `digital-garden` section alongside `blogs` (Q3).
@@ -57,6 +59,6 @@ Only **4 priorities** are funded for daily/weekly willpower. Everything else is 
 | Quarter | Primary Focus | Key Milestones | Autopilot / Life Admin |
 | :--- | :--- | :--- | :--- |
 | **Q1 (Jan–Mar)** | Foundation & Prep | **Career:** Core DSA, System Design, AI Eng prep *(or 90-day onboarding if Dec offer converts)*; private Digital Garden notes. **Physical:** Nutrition baseline + swimming + Couch-to-5K Weeks 1–6. **Mental:** Daily 10-min meditation or therapy cadence. **Relationship:** Honest reflection & criteria clarity. | Automate home/retirement SIPs (Jan); Domestic Trip #1 (Mar). |
-| **Q2 (Apr–Jun)** | Execution & Clarity | **Career:** Active Staff interview loop + top-down communication drills *(or mid-year Staff impact review)*. **Physical:** Complete Couch-to-5K Week 9 (first continuous 5K); ~5–6 kg down. **Relationship:** Reach clear marriage decision & act on it. | Finalize car & bike upgrade; Domestic Trip #2 (Jun). |
+| **Q2 (Apr–Jun)** | Execution & Clarity | **Career:** Active Staff interview loop + top-down communication drills *(or mid-year Staff impact review)*. **Physical:** Complete Couch-to-5K Week 9 (first continuous 5K); ~5–6 kg down. **Relationship:** Reach clear marriage decision & act on it. | Finalize **Bonneville T40 Black Edition** (~₹3.6L) & **car** (₹10–12L); Domestic Trip #2 (Jun). |
 | **Q3 (Jul–Sep)** | Transition & First Ship | **Career:** Onboard new role with firm boundaries *(or consolidate current role)*. **Physical:** Maintain 5K fitness & ~8–10 kg down. **Unlock H2:** Resume publishing 1–2 deep-dive posts on `TheStaffBlueprint.com` (`blogs`) from Q1–Q2 notes and launch the `digital-garden` section on `TheStaffBlueprint.com`. | Book & take Foreign Trip (Q3/Q4). |
 | **Q4 (Oct–Dec)** | Build & Consolidate | **Unlock H2:** Polish and deploy 1 focused AI/full-stack micro-app on `Urhives.com` (not the whole ecosystem). **Health & Mental:** Sustain -10 kg, 5K, and composure habits through year-end. | Domestic Trip #3; Annual finance & 2028 Board review. |
