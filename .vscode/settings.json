@@ -1,0 +1,44 @@
+{
+  "files.autoSave": "afterDelay",
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": false,
+  "editor.wrappingIndent": "indent",
+  "foam.edit.linkReferenceDefinitions": "withExtensions",
+  "[markdown]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    }
+  },
+  "workbench.editorAssociations": {
+    "*.md": "markdownEditorOptimized.editor",
+    "*.markdown": "markdownEditorOptimized.editor",
+    "*.mdx": "markdownEditorOptimized.editor",
+    "*.mdc": "markdownEditorOptimized.editor",
+    "git:/**/*.md": "default",
+    "git:/**/*.markdown": "default",
+    "git:/**/*.mdx": "default",
+    "git:/**/*.mdc": "default",
+    "git:**/*.md": "default",
+    "git:**/*.markdown": "default",
+    "git:**/*.mdx": "default",
+    "git:**/*.mdc": "default",
+    "chat-editing-text-model:/**/*.md": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:/**/*.markdown": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:/**/*.mdx": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:/**/*.mdc": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:**/*.md": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:**/*.markdown": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:**/*.mdx": "markdownEditorOptimized.editor",
+    "chat-editing-text-model:**/*.mdc": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:/**/*.md": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:/**/*.markdown": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:/**/*.mdx": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:/**/*.mdc": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:**/*.md": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:**/*.markdown": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:**/*.mdx": "markdownEditorOptimized.editor",
+    "chat-editing-snapshot-text-model:**/*.mdc": "markdownEditorOptimized.editor"
+  }
+}
