@@ -57,6 +57,12 @@
   - [ ] Behavioral / CARL stories polish
 - [ ] **Tue, Jan 12 — Apple F2F onsite (4 rounds)** `#career`
 - [ ] **Post-Jan 12 — AI Engineering Phase 2** (raw local agent loop without framework) `#career`
+- [ ] **Post-Jan 12 — Data Engineering Study** (`private/curriculum/data-engineering.md`; notes: `private/notes/data-engineering/REAME.md`) `#career`
+  - [x] Darshil Parmar 25m overview (*Fundamentals of Data Engineering* notes captured)
+  - [ ] Phase 1 videos (~2.5h at 1.5x): Ankit Bansal (full 45m), Manjinder Brar (M1/M3/M4), Afaque Ahmad (`1:02:29`–`1:16:40`, `1:23:59`–`1:27:33`, `1:29:02`–end)
+  - [ ] Phase 2 docs (~60–75m): Apache Hudi (CoW vs. MoR), Airflow 3.x (DAG Processor, API Server, EdgeExecutor, Triggerer) & vs. Dagster, Debezium CDC / Outbox / WAP, OLAP engines (Trino, ClickHouse/Druid/Pinot, DuckDB), Spark tuning (skew/AQE/broadcast/small files)
+  - [ ] Phase 3 active recall (~45–60m): orbital telemetry whiteboard drill + 3 Staff leadership stories (Protobuf, 600M backfill, CADIX)
+  - [ ] Optional gap-filler videos (10–30m each): Iceberg/Hudi/Delta, Airflow deep dive, ClickHouse/Druid/Pinot, Spark 10 concepts, 20 mock questions
 - [ ] **Jan 3 — Launch 30-day morning anchor habit** (easy swim/walk + 10 min stillness before Slack/email) `#composure`
 - [ ] **Jan 13 — Start Couch-to-5K Week 1** (3 runs/week + nutrition baseline toward -10 kg) `#physical`
 - [ ] **Q1 — Honest reflection & criteria clarity on marriage decision** (target decision by Q2) `#relationship`

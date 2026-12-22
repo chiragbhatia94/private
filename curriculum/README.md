@@ -11,7 +11,12 @@ All technical study roadmaps and active interview prep plans live here. Notion-o
 2. **[Staff Engineer Interview Prep Syllabus](interview-prep-syllabus.md)** *(from Notion — authoritative)*
    - Core resources (`hellointerview.com`, GATE DSA/DBMS), System Design, LLD, 92 DSA problems, CARL Behavioral, Core Java & JVM Internals, AI/ML Engineering, and 30-day execution reference.
    - **Study Notes:** [`../notes/interview-prep/README.md`](../notes/interview-prep/README.md)
+3. **[Staff-Level Data Engineering Curriculum](data-engineering.md)** *(breadth-first + depth gap-fillers)*
+   - **Phase 1:** Triaged video pass (~2.5 hrs: Ankit Bansal 45m, Manjinder Brar M1/M3/M4, Afaque Ahmad selected chapters; Darshil Parmar 25m already noted).
+   - **Phase 2:** Depth reading — Apache Hudi (CoW vs. MoR) & Lakehouse formats, OLAP/SQL aggregation engines (Trino, ClickHouse/Druid/Pinot, DuckDB), Airflow 3.x architecture & Airflow vs. Dagster, CDC (Debezium log-based, Outbox, WAP), and Spark tuning levers.
+   - **Phase 3:** Active recall & orbital-telemetry whiteboard dry run + 3 Staff leadership stories.
+   - **Study Notes:** [`../notes/data-engineering/REAME.md`](../notes/data-engineering/REAME.md)
 
 ## Active Sprint Plan
-3. **[Apple (Jan 12) & Digantara (Dec 22) Prep Plan](apple-digantara-prep.md)**
+4. **[Apple (Jan 12) & Digantara (Dec 22) Prep Plan](apple-digantara-prep.md)**
    - Immediate JD-mapped execution checklist and day-by-day schedule (including 1M RPS local/edge architecture video: `https://www.youtube.com/watch?v=W4EwfEU8CGA`).
