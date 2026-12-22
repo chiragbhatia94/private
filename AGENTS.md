@@ -9,7 +9,7 @@ Read `profile.md` and `active-context.md` before responding so you match the use
 - `profile.md` — Persona, communication preferences, and behavioral guardrails.
 - `active-context.md` — Current focus snapshot, active study/interview schedule, and keystone habit.
 - `curriculum/` — Single-source study syllabi and active sprint plans (`README.md` is the index).
-- `notes/` — Study and technical notes by topic (`ai-engineering/`, `interview-prep/`, `research/`, `vibe-coding/`).
+- `notes/` — Study and technical notes by topic (`ai-engineering/`, `interview-prep/`, `research/`, `vibe-coding/`, and rough 1-page idea dumps in `proposals/` linked from `horizons/parking-lot.md`).
 - `horizons/` — 5-horizon goal cards, habits, pre-mortems, and parking lot.
 - `logs/` — Monthly private logs (`YYYY-MM.md`).
 - `assets/` — Local images/attachments referenced by notes.
